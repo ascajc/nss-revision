@@ -1,8 +1,8 @@
 // Offline copy for the phone: pages come from the network first (so a rebuild shows up), the cache when offline.
-const VERSION = "2026-12-08T21:56";
+const VERSION = "2026-12-08T23:12";
 const CACHE = "uni-" + VERSION;
 const FILES = [
-  "./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "apple-touch-icon.png",
+  "./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "viva-pocket.pdf",
   "fonts/atkinson-next.woff2", "fonts/atkinson-next-italic.woff2", "fonts/source-serif-4.woff2", "fonts/source-serif-4-italic.woff2",
 ];
 
